@@ -1,0 +1,27 @@
+{
+  "slug": "asaas-b2b-tax-retention-nfs-e-net-settler",
+  "name": "Asaas B2B Tax Retention & NFS-e Net Settler",
+  "platform": "asaas",
+  "niche": "Asaas & Flapp Store (flappstore.asaas.com) • B2B Tax Compliance",
+  "pitch_summary": "Automates the calculation of federal retentions (PIS, COFINS, CSLL, IRRF) and municipal ISS for B2B invoices, dynamically adjusting Asaas charge values to match net receivables while ensuring NFS-e compliance.",
+  "price_display": "R$ 149,90/mês",
+  "actions": [
+    "calculate_federal_retentions",
+    "validate_municipal_iss_rate",
+    "sync_net_charge_with_nfse"
+  ],
+  "sample_payload": {
+    "gross_value": 7500.0,
+    "service_cnae": "6202300",
+    "customer_type": "CORPORATE",
+    "city_ibge_code": "3550308",
+    "apply_csrf_retention": true,
+    "is_simples_nacional": false
+  },
+  "scopes": [
+    "billing:write",
+    "invoice:write",
+    "customer:read"
+  ],
+  "payment_url": "https://buy.stripe.com/cNidRbcwp2hQ4y0bAn9MZ1W"
+}
